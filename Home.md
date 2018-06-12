@@ -52,7 +52,7 @@ Macros used are :
 *void newsolidline(void)
 *void hashline(void)
 
-**In function loading, solidline and newsolidline  I used ASCII BLACK SQUARE (CODE - 254), Equals sign and the **
+**In function loading, solidline and newsolidline  I used ASCII BLACK SQUARE (CODE - 254), Equals sign and the**
 
  ![ASCII BLACK SQUARE](http://www.theasciicode.com.ar/ascii-codes/black-square-ascii-code-254.gif)
 
