@@ -6,14 +6,14 @@ So moving on to the project, It was not given by any of my teachers, I just made
 
 **The project is divided into following sections majorly :**
 
-**1. Header Files : windows.h , stdio.h  and string.h**
-**2. Macros for some printing stuff and the Windows CLS system command.**
-**3. Functions for performing tasks on accounts.**
-**4. Functions for printing lines.**
-**5. Type-defined structure for the account information.**
-**6. FILE pointer for the database storage.**
-**7. Global flag variable for checking the login.**
-**8. Main function.**
-**9. Function for credits,login and loading animation.**
+1. Header Files : windows.h , stdio.h  and string.h
+2. Macros for some printing stuff and the Windows CLS system command.
+3. Functions for performing tasks on accounts.
+4. Functions for printing lines.
+5. Type-defined structure for the account information.
+6. FILE pointer for the database storage.
+7. Global flag variable for checking the login.
+8. Main function.
+9. Function for credits,login and loading animation.
 
 
